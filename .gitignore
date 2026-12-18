@@ -1,0 +1,61 @@
+node_modules/
+dist/
+build/
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.log
+*.zip
+
+# Prisma / SQLite
+src/engine1_db/prisma/dev.db
+src/engine1_db/prisma/gymverse.db
+src/engine1_db/prisma/*.db
+src/engine1_db/prisma/*.db-journal
+src/engine1_db/prisma/*.db-wal
+src/engine1_db/prisma/*.db-shm
+.env
+.env.local
+.env.*.backup
+src/engine1_db/prisma/mysql-archive/.env*
+
+# Vite
+src/engine3_web/client/.vite/
+
+# Coverage
+coverage/
+
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build files
+dist/
+build/
+coverage/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+
+# SQLite databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.log
+*.zip
+*.bak
+*.dump
+
