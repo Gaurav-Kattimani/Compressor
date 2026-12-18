@@ -1,0 +1,20 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --workspace-root run dev:server",
+    "build": "pnpm --workspace-root run build:server",
+    "start": "pnpm --workspace-root run start",
+    "setup": "pnpm --workspace-root run setup",
+    "test": "pnpm --workspace-root run test:server",
+    "test:watch": "pnpm --workspace-root run test:watch",
+    "db:migrate": "pnpm --workspace-root run db:migrate",
+    "db:deploy": "pnpm --workspace-root run db:deploy",
+    "db:studio": "pnpm --workspace-root run db:studio",
+    "db:seed": "pnpm --workspace-root run db:seed",
+    "db:reset": "pnpm --workspace-root run db:reset",
+    "slots:generate": "pnpm --workspace-root run slots:generate",
+    "mail:verify": "pnpm --workspace-root run mail:verify"
+  }
+}

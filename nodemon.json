@@ -1,0 +1,13 @@
+{
+  "watch": [
+    "src/engine1_db",
+    "src/engine2_logic",
+    "src/engine3_web/server"
+  ],
+  "ext": "ts,json",
+  "ignore": [
+    "**/dist/**",
+    "**/node_modules/**"
+  ],
+  "exec": "ts-node src/engine3_web/server/index.ts"
+}

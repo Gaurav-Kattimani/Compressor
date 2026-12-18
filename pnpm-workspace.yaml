@@ -1,0 +1,9 @@
+packages:
+  - "src/engine3_web/client"
+  - "src/engine3_web/server"
+  - "src/engine2_logic/shared"
+allowBuilds:
+  '@prisma/client': true
+  '@prisma/engines': true
+  esbuild: true
+  prisma: true
